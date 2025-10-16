@@ -1,0 +1,216 @@
+2025-04-07 07:31:56 - Update request received
+2025-04-07 07:31:56 - No update POST data received
+2025-04-07 07:32:05 - Update request received
+2025-04-07 07:32:05 - No update POST data received
+2025-04-07 07:34:17 - Update request received
+2025-04-07 07:34:17 - Project ID: 59, Allotment: 2100.00
+2025-04-07 07:34:17 - Direct SQL: UPDATE project SET allotment = 2100.00 WHERE project_id = 59
+2025-04-07 07:34:17 - Direct update successful
+2025-04-07 07:34:23 - Update request received
+2025-04-07 07:34:23 - Project ID: 59, Allotment: 21000.00
+2025-04-07 07:34:23 - Direct SQL: UPDATE project SET allotment = 21000.00 WHERE project_id = 59
+2025-04-07 07:34:23 - Direct update successful
+2025-04-15 05:04:29 - Update request received
+2025-04-15 05:04:29 - Project ID: 59, Allotment: 20000.00
+2025-04-15 05:04:29 - Direct SQL: UPDATE project SET allotment = 20000.00 WHERE project_id = 59
+2025-04-15 05:04:29 - Direct update successful
+2025-04-15 05:05:08 - Update request received
+2025-04-15 05:05:08 - Project ID: 59, Allotment: 21000.00
+2025-04-15 05:05:08 - Direct SQL: UPDATE project SET allotment = 21000.00 WHERE project_id = 59
+2025-04-15 05:05:08 - Direct update successful
+2025-04-15 06:27:28 - Update request received
+2025-04-15 06:27:28 - Project ID: 59, Allotment: 20000.00
+2025-04-15 06:27:28 - Direct SQL: UPDATE project SET allotment = 20000.00 WHERE project_id = 59
+2025-04-15 06:27:28 - Direct update successful
+2025-04-15 07:39:47 - Update request received
+2025-04-15 07:39:47 - Draft ID: 10, Payee: heheh,Allotment: 
+2025-04-15 07:39:47 - Direct SQL: UPDATE draft_project SET payee = heheh, cash_allotment = 500 WHERE draft_id = 10
+2025-04-15 07:40:10 - Update request received
+2025-04-15 07:40:10 - Draft ID: 14, Payee: asd,Allotment: 
+2025-04-15 07:40:10 - Direct SQL: UPDATE draft_project SET payee = asd, cash_allotment = 1000 WHERE draft_id = 14
+2025-04-15 07:40:33 - Update request received
+2025-04-15 07:40:33 - Draft ID: 14, Payee: asd,Cash_Allotment: 1000
+2025-04-15 07:40:33 - Direct SQL: UPDATE draft_project SET payee = asd, cash_allotment = 1000 WHERE draft_id = 14
+2025-04-15 07:42:53 - Update request received
+2025-04-15 07:42:53 - Draft ID: 14, Payee: asd, Cash_Allotment: 1000
+2025-04-15 07:42:53 - Direct SQL: UPDATE draft_project SET payee = asd, cash_allotment = 1000 WHERE draft_id = 14
+2025-04-15 07:46:02 - Update request received
+2025-04-15 07:46:02 - Draft ID: 14, Payee: asd, Cash_Allotment: 1000
+2025-04-15 07:46:02 - Update successful
+2025-04-15 07:46:19 - Update request received
+2025-04-15 07:46:19 - Draft ID: 14, Payee: HAHAHA, Cash_Allotment: 1100.00
+2025-04-15 07:46:19 - Update successful
+2025-04-15 08:01:48 - Update request received
+2025-04-15 08:01:48 - Draft ID: 4, Payee: qwertyui, Cash_Allotment: 9999
+2025-04-15 08:01:48 - Update successful
+2025-04-15 08:03:51 - Update request received
+2025-04-15 08:03:51 - Draft ID: 14, Payee: HAHAHA, Cash_Allotment: 1000.00
+2025-04-15 08:03:51 - Update successful
+2025-04-15 08:24:11 - Update request received
+2025-04-15 08:24:11 - Draft ID: 14, Payee: HAHAHA, Cash_Allotment: 999
+2025-04-15 08:24:11 - Update successful
+2025-04-15 08:24:28 - Update request received
+2025-04-15 08:24:28 - Draft ID: 4, Payee: qwertyui, Cash_Allotment: 10000
+2025-04-15 08:24:28 - Update successful
+2025-04-15 08:42:51 - Update request received
+2025-04-15 08:42:51 - Draft ID: 18, Payee: bsmed, Cash_Allotment: 900
+2025-04-15 08:42:51 - Update successful
+2025-04-15 08:51:06 - Update request received
+2025-04-15 08:51:06 - Draft ID: 20, Payee: tetete, Cash_Allotment: 12000
+2025-04-15 08:51:06 - Update successful
+2025-04-15 08:57:17 - Update request received
+2025-04-15 08:57:17 - Draft ID: 22, Payee: TrustFund, Cash_Allotment: 9999
+2025-04-15 08:57:17 - Update successful
+2025-04-15 09:03:50 - Update request received
+2025-04-15 09:03:50 - Draft ID: 23, Payee: coconut, Cash_Allotment: 9999
+2025-04-15 09:03:50 - Update successful
+2025-04-15 09:14:23 - Update request received
+2025-04-15 09:14:23 - Draft ID: 24, Payee: DTI RO XII, Cash_Allotment: 500
+2025-04-15 09:14:23 - Update successful
+<<<<<<< HEAD
+2025-04-15 10:19:04 - Update request received
+2025-04-15 10:19:04 - Draft ID: 3, Payee: thank that, Cash_Allotment: 500
+2025-04-15 10:19:04 - Update successful
+2025-04-15 10:21:12 - Update request received
+2025-04-15 10:21:12 - Draft ID: 1, Payee: sdaaewad, New Cash_Allotment: 800
+2025-04-15 10:21:12 - Current values: Allotment: 1000, Balance: 800
+2025-04-15 10:21:12 - Calculated new balance: 600
+2025-04-15 10:21:12 - Update successful
+=======
+2025-04-15 10:03:24 - Update request received
+2025-04-15 10:03:24 - Draft ID: 25, Payee: YAMAN, New Cash_Allotment: 8000.00
+2025-04-15 10:03:24 - Current values: Allotment: 10000, Balance: 8000
+2025-04-15 10:03:24 - Calculated new balance: 6000
+2025-04-15 10:03:24 - Update successful
+2025-04-15 10:03:40 - Update request received
+2025-04-15 10:03:40 - Draft ID: 25, Payee: YAMAN, New Cash_Allotment: 12000
+2025-04-15 10:03:40 - Current values: Allotment: 8000, Balance: 6000
+2025-04-15 10:03:40 - Calculated new balance: 10000
+2025-04-15 10:03:40 - Update successful
+2025-04-21 05:51:09 - Update request received
+2025-04-21 05:51:09 - Project ID: , Allotment: 31000.00
+2025-04-21 05:51:09 - Failed to get current values
+2025-04-21 05:51:17 - Update request received
+2025-04-21 05:51:17 - Project ID: , Allotment: 31000.00
+2025-04-21 05:51:17 - Failed to get current values
+2025-04-21 05:52:23 - Update request received
+2025-04-21 05:52:23 - Project ID: , Allotment: 31000.00
+2025-04-21 05:52:23 - Failed to get current values
+2025-04-21 05:53:31 - Update request received
+2025-04-21 05:53:31 - Project ID: 387, Allotment: 31000.00
+2025-04-21 05:53:31 - Current values: Allotment: 30000, Balance: 30000
+2025-04-21 05:53:31 - Calculated new balance: 0
+2025-04-21 05:53:31 - Update successful
+2025-04-21 05:53:51 - Update request received
+2025-04-21 05:53:51 - Project ID: 387, Allotment: 1000
+2025-04-21 05:53:51 - Current values: Allotment: 0, Balance: 0
+2025-04-21 05:53:51 - Calculated new balance: 0
+2025-04-21 05:53:51 - Update successful
+2025-04-21 05:54:28 - Update request received
+2025-04-21 05:54:28 - Project ID: 387, Allotment: 10000
+2025-04-21 05:54:28 - Current values: Allotment: 0, Balance: 0
+2025-04-21 05:54:28 - Calculated new balance: 0
+2025-04-21 05:54:28 - Update successful
+2025-04-21 05:57:49 - Update request received
+2025-04-21 05:57:49 - Project ID: 387, Allotment: 30000.00
+2025-04-21 05:57:49 - Current values: Allotment: 0, Balance: 0
+2025-04-21 05:57:49 - Calculated new balance: 30000
+2025-04-21 05:57:49 - Update successful
+2025-04-21 05:58:00 - Update request received
+2025-04-21 05:58:00 - Project ID: 387, Allotment: 29000.00
+2025-04-21 05:58:00 - Current values: Allotment: 30000, Balance: 30000
+2025-04-21 05:58:00 - Calculated new balance: 29000
+2025-04-21 05:58:00 - Update successful
+2025-04-21 05:58:09 - Update request received
+2025-04-21 05:58:09 - Project ID: 387, Allotment: 30000.00
+2025-04-21 05:58:09 - Current values: Allotment: 29000, Balance: 29000
+2025-04-21 05:58:09 - Calculated new balance: 30000
+2025-04-21 05:58:09 - Update successful
+2025-04-21 06:08:26 - Update request received
+2025-04-21 06:08:26 - Project ID: 398, Allotment: 1000
+2025-04-21 06:08:26 - Current values: Allotment: 0, Balance: 0
+2025-04-21 06:08:26 - Calculated new balance: 1000
+2025-04-21 06:08:26 - Update successful
+2025-04-21 06:08:50 - Update request received
+2025-04-21 06:08:50 - Project ID: 386, Allotment: 320000
+2025-04-21 06:08:50 - Current values: Allotment: 318000, Balance: 318000
+2025-04-21 06:08:50 - Calculated new balance: 320000
+2025-04-21 06:08:50 - Update successful
+2025-04-21 06:09:09 - Update request received
+2025-04-21 06:09:09 - Project ID: 386, Allotment: 318000
+2025-04-21 06:09:09 - Current values: Allotment: 320000, Balance: 320000
+2025-04-21 06:09:09 - Calculated new balance: 318000
+2025-04-21 06:09:09 - Update successful
+2025-04-21 06:09:21 - Update request received
+2025-04-21 06:09:21 - Project ID: 398, Allotment: 000
+2025-04-21 06:09:21 - Current values: Allotment: 1000, Balance: 1000
+2025-04-21 06:09:21 - Calculated new balance: 0
+2025-04-21 06:09:21 - Update successful
+2025-04-21 06:16:56 - Update request received
+2025-04-21 06:16:56 - Project ID: 59, Allotment: 21000.00
+2025-04-21 06:16:56 - Direct SQL: UPDATE project SET allotment = 21000.00 WHERE project_id = 59
+2025-04-21 06:16:56 - Direct update successful
+2025-04-21 06:17:03 - Update request received
+2025-04-21 06:17:03 - Project ID: 59, Allotment: 20000.00
+2025-04-21 06:17:03 - Direct SQL: UPDATE project SET allotment = 20000.00 WHERE project_id = 59
+2025-04-21 06:17:03 - Direct update successful
+2025-04-21 06:19:55 - Update request received
+2025-04-21 06:19:55 - Project ID: 59, Allotment: 21000.00
+2025-04-21 06:19:55 - Current values: Allotment: 20000, Balance: 20000
+2025-04-21 06:19:55 - Calculated new balance: 21000
+2025-04-21 06:19:55 - Update successful
+2025-04-21 06:22:16 - Update request received
+2025-04-21 06:22:16 - Project ID: 59, Allotment: 20000.00
+2025-04-21 06:22:16 - Current values: Allotment: 21000, Balance: 21000
+2025-04-21 06:22:16 - Calculated new balance: 20000
+2025-04-21 06:22:16 - Update successful
+2025-04-21 06:23:37 - Update request received
+2025-04-21 06:23:37 - Project ID: 59, Allotment: 22000.00
+2025-04-21 06:23:37 - Current values: Allotment: 20000, Balance: 20000
+2025-04-21 06:23:37 - Calculated new balance: 22000
+2025-04-21 06:23:37 - Update successful
+2025-04-21 06:23:42 - Update request received
+2025-04-21 06:23:42 - Project ID: 59, Allotment: 20000.00
+2025-04-21 06:23:42 - Current values: Allotment: 22000, Balance: 22000
+2025-04-21 06:23:42 - Calculated new balance: 20000
+2025-04-21 06:23:42 - Update successful
+2025-04-21 06:38:36 - Update request received
+2025-04-21 06:38:36 - Project ID: 386, Allotment: 319000.00
+2025-04-21 06:38:36 - Current values: Allotment: 318000, Balance: 318000
+2025-04-21 06:38:36 - Calculated new balance: 319000
+2025-04-21 06:38:36 - Update successful
+2025-04-21 06:38:43 - Update request received
+2025-04-21 06:38:43 - Project ID: 386, Allotment: 318000.00
+2025-04-21 06:38:43 - Current values: Allotment: 319000, Balance: 319000
+2025-04-21 06:38:43 - Calculated new balance: 318000
+2025-04-21 06:38:43 - Update successful
+2025-04-21 06:44:01 - Update request received
+2025-04-21 06:44:01 - Project ID: 446, Allotment: 2000.00
+2025-04-21 06:44:01 - Current values: Allotment: 1000, Balance: 1000
+2025-04-21 06:44:01 - Calculated new balance: 2000
+2025-04-21 06:44:01 - Update successful
+2025-04-21 07:11:01 - Update request received
+2025-04-21 07:11:01 - Project ID: 398, Allotment: 4000
+2025-04-21 07:11:01 - Current values: Allotment: 0, Balance: 0
+2025-04-21 07:11:01 - Calculated new balance: 4000
+2025-04-21 07:11:01 - Update successful
+2025-04-21 07:11:08 - Update request received
+2025-04-21 07:11:08 - Project ID: 398, Allotment: 0
+2025-04-21 07:11:08 - Current values: Allotment: 4000, Balance: 4000
+2025-04-21 07:11:08 - Calculated new balance: 0
+2025-04-21 07:11:08 - Update successful
+2025-04-22 04:44:32 - Update request received
+2025-04-22 04:44:32 - Draft ID: 3, Payee: Haha, New Cash_Allotment: 1210.00
+2025-04-22 04:44:32 - Current values: Allotment: 1212, Balance: 1210
+2025-04-22 04:44:32 - Calculated new balance: 1208
+2025-04-22 04:44:32 - Update successful
+2025-04-23 03:58:45 - Update request received
+2025-04-23 03:58:45 - Project ID: 386, Allotment: 319000.00
+2025-04-23 03:58:45 - Current values: Allotment: 318000, Balance: 318000
+2025-04-23 03:58:45 - Calculated new balance: 319000
+2025-04-23 03:58:45 - Update successful
+2025-04-23 03:58:53 - Update request received
+2025-04-23 03:58:53 - Project ID: 386, Allotment: 318000.00
+2025-04-23 03:58:53 - Current values: Allotment: 319000, Balance: 319000
+2025-04-23 03:58:53 - Calculated new balance: 318000
+2025-04-23 03:58:53 - Update successful
